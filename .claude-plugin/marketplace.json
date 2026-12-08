@@ -1,0 +1,15 @@
+{
+  "name": "toothless-studio",
+  "owner": { "name": "Teerathap Yaisungnoen" },
+  "metadata": { "description": "Toothless studio: a content pipeline for code-rendered cartoon Shorts", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "toothless-studio",
+      "description": "IDEATE, SCRIPT, PRODUCE, QA, PUBLISH, LEARN for code-rendered Thai kids' cartoon Shorts.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": { "name": "Teerathap Yaisungnoen" },
+      "tags": ["video", "remotion", "shorts", "content-pipeline", "thai"]
+    }
+  ]
+}
