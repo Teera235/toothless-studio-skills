@@ -30,7 +30,7 @@ Avoid: lying/prohibition rules, lonely or scary premises, punishment plots (all 
 
 ## Scoring (0–5 each, keep the table in the pitch file)
 
-1. **Hook clarity**: a child gets the rule in one sentence.
+1. **Hook clarity**: anyone, kids included, gets the rule in one sentence; themes should hold teens and adults too.
 2. **Want-to-know**: "what would MY X be?" or "what happens when…?"
 3. **Twist warmth**: twist reframes the rule kindly; loop endings score +1.
 4. **Cast fit**: uses A/C/D as themselves; D-centric stories get +1 while D is building recognition.

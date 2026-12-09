@@ -1,6 +1,6 @@
 ---
 name: toothless
-description: Entry point of the Toothless studio pipeline (IDEATE, SCRIPT, PRODUCE, QA, PUBLISH, LEARN) for the code-rendered Thai kids' blocky cartoon Shorts channel. Use before any work on this channel - new plots, a new episode, a re-render, uploading, or reading analytics - to pick the stage skill and apply the channel's rules.
+description: Entry point of the Toothless studio pipeline (IDEATE, SCRIPT, PRODUCE, QA, PUBLISH, LEARN) for the code-rendered Thai all-ages blocky cartoon Shorts channel. Use before any work on this channel - new plots, a new episode, a re-render, uploading, or reading analytics - to pick the stage skill and apply the channel's rules.
 ---
 
 # Toothless studio
@@ -19,7 +19,7 @@ Read `CLAUDE.md` (channel rules, spec, cast) and `stories/registry.json` (every 
 ## Iron laws
 
 1. **Original or nothing.** Every episode has a new world rule and a new twist. Check `stories/registry.json` and `research/benchmark-*.md` before pitching; never reuse the benchmark channel's rules, names or plots, and never ship a re-skin of our own episode.
-2. **Kid-safe.** Main audience is children: no violence, gore, real danger shown as fun, scary imagery, mean-spirited jokes, brands, or Roblox names/tags/UI.
+2. **Family-safe.** Main audience is Thai viewers of all ages (teens and families, owner decision 2026-12-09), and children watch too: no violence, gore, real danger shown as fun, scary imagery, mean-spirited jokes, brands, or Roblox names/tags/UI.
 3. **Nothing goes public without the owner's yes in chat.** Uploads are created as Private (or Scheduled only after the yes). A request like "upload it" starts the gate; it is not the yes for going public.
 4. **No "done" without evidence.** A rendered file, `scripts/qa_check.py` (shipped in this plugin) output, and a contact sheet you looked at in this session.
 

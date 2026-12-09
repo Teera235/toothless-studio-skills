@@ -3,7 +3,7 @@ name: toothless-script
 description: SCRIPT stage - turn a picked pitch into stories/story-NNN.json (lines with ids and speakers, voices) plus a beat/shot-list .md that lands at 60-75 seconds with a 1-2 second hook and a twist or loop ending. Use after a plot is picked, or when a script must be rewritten for timing.
 ---
 
-# SCRIPT: 60–75 seconds of Thai narration that holds kids
+# SCRIPT: Thai narration that holds viewers of all ages
 
 ## Structure (beats → line ids)
 
@@ -22,7 +22,7 @@ description: SCRIPT stage - turn a picked pitch into stories/story-NNN.json (lin
 - Narrator A speaks in first person ("ฉัน"). Others speak only short lines; dog words are one word unless the story is about D speaking.
 - Spaces mark caption phrases: write `ต้นไม้ของฉัน ไม่เคยโตเลย`, not one long run. ≤ 16 visible characters per phrase where possible.
 - Sizing: edge-tts Niwat at +6% speaks about 8–9 Thai syllables per second. 18–22 lines ≈ 65–70 s with gap 0.28 s. Re-check after audio; trim lines rather than speeding the voice past +10%.
-- Kids' Thai: everyday words, no slang that dates fast, no sarcasm. Names stay TBD (use "ฉัน", "น้อง", "หมาของฉัน") until the owner names the cast.
+- Everyday Thai that teens and adults enjoy and kids can follow (not baby talk or a nursery tone), no slang that dates fast, no sarcasm. Names stay TBD (use "ฉัน", "น้อง", "หมาของฉัน") until the owner names the cast.
 - Every line id is a scene anchor: name ids by what happens (`kite`, `fall`, `bloom`), not `l7`.
 
 ## Files
